@@ -74,3 +74,4 @@ dotnet test
 - Система справки: `docs/practice11/help/`
 - План DR: `docs/practice11/05-disaster-recovery-plan.md`
 - Паспорт программы: `docs/practice11/06-program-passport.md`
+# dnevnik
